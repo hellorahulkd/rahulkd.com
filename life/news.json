@@ -1,17 +1,85 @@
 {
- "fetched_at": "2026-12-05T02:06:06.298Z",
+ "fetched_at": "2026-12-06T01:16:40.308Z",
  "total": 84,
  "problems": [
-  "Markets & investing / Markets today: HTTP 429",
-  "Markets & investing / ASX & rates: HTTP 429",
-  "Australia — business / Australia business: HTTP 429",
-  "India — business / India business: HTTP 429",
-  "Discovery & innovation / Emerging trends: HTTP 429"
+  "India — business / India business: HTTP 429"
  ],
  "sections": {
   "ai_tech": {
    "label": "AI & technology",
    "items": [
+    {
+     "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+     "at": "2026-12-05T22:46:47.000Z",
+     "source": "The Verge"
+    },
+    {
+     "title": "Yo, one of the most pointless apps ever, is back",
+     "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+     "at": "2026-12-05T20:55:57.000Z",
+     "source": "The Verge"
+    },
+    {
+     "title": "Fortnite launches its ‘next era’ with a new way to play",
+     "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+     "at": "2026-12-05T20:33:04.000Z",
+     "source": "The Verge"
+    },
+    {
+     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+     "at": "2026-12-05T20:22:40.000Z",
+     "source": "TechCrunch AI"
+    },
+    {
+     "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+     "at": "2026-12-05T19:49:32.000Z",
+     "source": "The Verge"
+    },
+    {
+     "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+     "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+     "at": "2026-12-05T18:51:03.000Z",
+     "source": "TechCrunch AI"
+    },
+    {
+     "title": "Jensen Huang does not recall",
+     "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+     "at": "2026-12-05T16:45:11.000Z",
+     "source": "TechCrunch AI"
+    },
+    {
+     "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+     "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+     "at": "2026-12-05T16:00:00.000Z",
+     "source": "The Verge"
+    },
+    {
+     "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+     "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+     "at": "2026-12-05T15:58:00.000Z",
+     "source": "The Verge"
+    },
+    {
+     "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+     "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+     "at": "2026-12-05T15:00:00.000Z",
+     "source": "The Verge"
+    },
+    {
+     "title": "Solitaire is having a moment",
+     "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+     "at": "2026-12-05T13:00:00.000Z",
+     "source": "The Verge"
+    },
+    {
+     "title": "A great new app for saving almost anything",
+     "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+     "at": "2026-12-05T13:00:00.000Z",
+     "source": "The Verge"
+    },
     {
      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
@@ -23,78 +91,6 @@
      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
      "at": "2026-12-05T00:14:47.000Z",
      "source": "TechCrunch AI"
-    },
-    {
-     "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-     "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-     "at": "2026-12-04T23:32:35.000Z",
-     "source": "The Verge"
-    },
-    {
-     "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-     "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-     "at": "2026-12-04T22:57:28.000Z",
-     "source": "The Verge"
-    },
-    {
-     "title": "Drugs aren’t good for everyone",
-     "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-     "at": "2026-12-04T22:57:14.000Z",
-     "source": "The Verge"
-    },
-    {
-     "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-     "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-     "at": "2026-12-04T22:07:35.000Z",
-     "source": "TechCrunch AI"
-    },
-    {
-     "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
-     "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
-     "at": "2026-12-04T21:42:36.000Z",
-     "source": "The Verge"
-    },
-    {
-     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-     "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-     "at": "2026-12-04T21:02:42.000Z",
-     "source": "TechCrunch AI"
-    },
-    {
-     "title": "The Verge’s 2026 holiday gift guide",
-     "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-     "at": "2026-12-04T19:27:07.000Z",
-     "source": "The Verge"
-    },
-    {
-     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-     "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-     "at": "2026-12-04T18:52:15.000Z",
-     "source": "TechCrunch AI"
-    },
-    {
-     "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-     "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-     "at": "2026-12-04T18:45:03.000Z",
-     "source": "The Verge"
-    },
-    {
-     "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-     "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
-     "at": "2026-12-04T17:53:03.000Z",
-     "source": "The Verge"
-    },
-    {
-     "title": "Sonos adds iPhone home screen widgets to its iOS app",
-     "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
-     "at": "2026-12-04T16:00:12.000Z",
-     "source": "The Verge"
-    },
-    {
-     "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
-     "url": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
-     "at": "2026-12-04T16:00:00.000Z",
-     "source": "The Verge"
     }
    ]
   },
@@ -102,88 +98,88 @@
    "label": "Markets & investing",
    "items": [
     {
-     "title": "Eric Trump’s new VC fund is led by a prominent Seattle founder’s son, already backs two Bezos startups",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQTJqbGJOaDBJemZJdFAtZk82VlF2b2RfNUJJTm83S0NnSkVmS0FxN1RJNmxoQlJuWkpUdnFhSHVIWXJ4eEZoTjlWZzVtZmNsclN1WWE3bHpsUWdnTmJNaWJtaHBpTVJUbHBkZHRPYjhoTE9HZFI0a2xwdmUwaWtKV1c4dHpKTEVzY0R0a3ktNUZYa21LRFFkUDJ2TTVSVkp2d1ZiOGFYYnM4c0RKdEk2VkFRTlRRbGlodGhwSFJQVm1walkwS1FvVVZ3?oc=5",
-     "at": "2026-12-04T23:14:08.000Z",
-     "source": "GeekWire"
+     "title": "Busy streets for markets",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjY3I1UVBURHJSZEh5c0NZSzJlQ2d6cEJpVGZ5ZnhmQzE4cUtzZmJDaGhKUi1acWRPb0NZWW1LQTBQa1JkNWc5cURuZTg3RWxjLXNkTnVjbjFtMlFoS0RBeTZBY2kxRUlWOUpTNDBzOW51dl9ZU0paRmh3MUx0QQ?oc=5",
+     "at": "2026-12-06T01:00:21.000Z",
+     "source": "The Transcontinental"
     },
     {
-     "title": "Talenteo Sets Out a Three-Stage AI Plan as Seed Capital Passes $1M - أراجيك",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOHZRdjZzWkZBRXRLRUVpdnpjNnMycDBoRFVoWmd6ZDRTZy15UmcwU1BwaEtvdXRHRy1LcUtvSEtRM2lrR0RoODdGb251bmZWMHpkajFOdmNLVENYZE9UbFlBWEpMWEJEUEgxZkdzNEdCd19ON1dzRHc0UnpIRTlLalctTzAwU1A5eVMzMkFtblNjNXBjcnhJ?oc=5",
-     "at": "2026-12-04T20:35:35.000Z",
+     "title": "Australians were swindled into letting the housing market become a proxy for the economy. How can Albanese fix the mess? | Julianne Schultz",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTG9aa2NXR1lHdnczY2tkWk02eUxKT21zdVV0UDhTaEo1ZldfOXp4dHRXd0RodTFWcDNvQmxobGtnTDY5dU5aLUZqMlV6REd3aHJTSXI0LUtfb0tVX1A5Q3lEYmxzM29Ld1IwR3dhcEQ2eV9NUkJwYnNwWnBBSmx5bDBjdVNqaXhLWHJ5SEhxMFI4eHlBTmhtM2ZIRlNPcllIUXBFSlR4U2l3SUJLcWM3UTdxdVpTeFlrX2I0U1NITllXa0VzYm1KUWlCWUJpWVIySUlvVXR3?oc=5",
+     "at": "2026-12-06T00:53:00.000Z",
+     "source": "The Guardian"
+    },
+    {
+     "title": "ASX eyes record as Wall Street whacked by AI jitters",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNlJsclowV3JGbmNRSkNVR3lzQVlCTm9ocHVVczF1M0ZnU1lpdC1jd1V3bHE0WWhwVVVtcGhIMndyNXJRMTUyUm80YVVQd0NDVll1Rm5hWlBvcGdDTEJyNkNhMDNnbFpXdVpMaU5USmsyQ1QwUnNpMmxwbFNUMm12bzJTTHNnZnZ2T001MjhiN2R2UFIzQnZMLVNTbmEteVZoUlFQdFVFTXFjdm1lQ085cg?oc=5",
+     "at": "2026-12-06T00:53:00.000Z",
+     "source": "AFR"
+    },
+    {
+     "title": "The Week In Small Caps And Beyond: Life After Buffett",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa3NZY1ZSbVg5eE5KeWdVNmF0elpDUl92Ykt2SVVfVmdQV2xHeE9aOXNqNzhWM19YT0lNZW4yTHlyVVFMOGg2eU44Qkp6Z0YwbFpuZ3dHLW9obVZ0ZUFKckxfaGl2S2pWVUtDYmtidHd3X0lXa3dvdHZRTDR0NkhBRVpDSWdBbmxlaVBBNldtZ1IzQQ?oc=5",
+     "at": "2026-12-05T22:16:31.000Z",
+     "source": "Vox Markets"
+    },
+    {
+     "title": "Weekend Wrap: Laugh or cry? This week had both",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQemhOWE9HbEFjUnAwZm5sSVRseVpVbGVidTk4V1U3Ni1FaHY0VWZib2NXQmpoRlIzaG1ZWEJHVnIwNU01U3FTMmVsSmFYTUFZMi1UVk5NZ2x1ZktaRHRQNmh1Z1BfS1V4NVdjRHVIeVRwaExJSDh2Yk5NRWlCeldNTkhZYnZjSm8?oc=5",
+     "at": "2026-12-05T21:45:00.000Z",
+     "source": "Market Index"
+    },
+    {
+     "title": "Bumper attendance at markets",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MUVgyNEp0ZGpUcV9lbGV4bzRqSEtoNW4zeWp4WXJocHROWF8yZFdub1pITmN1TG82YThfLXNsN3hBUmVIZndXZmNKYzljbGVaQkU1WjBUMElPendmNFBRNEhrTGhEbGh1OTFwWTluU011QkY2b1lB?oc=5",
+     "at": "2026-12-05T20:01:34.000Z",
+     "source": "Central Queensland Today"
+    },
+    {
+     "title": "Autonomous Security Startup Aikido Raises $370 Million at a $4 Billion Valuation",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DZ1NqdlhwcHlZS253MzhDNGJ4V3dOZlo1RFFUQVA2eXd5N2Nkb1M4c2tpVlFnNzRpZkcyc1RSRHk3cHN5WnBrclhDUHJ5b1o5eTk0?oc=5",
+     "at": "2026-12-05T19:04:23.000Z",
+     "source": "Wowtale"
+    },
+    {
+     "title": "Flight Centre Travel Group Limited (FLT.AX) stock price, news, quote and history",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RUmtobURFMTNHMFBOMjZLSG9ULWpPM2ppR18yWjZsNDZMV1k1amVDdmt5MjJtWWJFYjlzOFBSSjJ2SVplOUk3Q0NhU2EwaXRyQWlnSA?oc=5",
+     "at": "2026-12-05T18:07:00.000Z",
+     "source": "Yahoo Finance Australia"
+    },
+    {
+     "title": "Laurimar Lakeside Markets to bring festive outdoor cinema to Doreen",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmNXVTlMemU4N21SdHRGbTUyd2FqVVMwNHdkaUlxUTd1TFA4Q3hyaEoyUlpRdzFTeEpsSTlTOWZONXcxeHhIeWtqT0RFRzZTc1h2a2k0WGQtM2U0UzMxQjd6U0ZIOS1PcmtqdmM0WWp0T05BNDdIdWFhb1puQWVaTk5tZ0V5SlkyVU9jaGY3YnRMYmxWckdWc0FSREcxS0V5aFVpY0VmWEgzaUtoVjVMc24ybm1aUQ?oc=5",
+     "at": "2026-12-05T18:06:01.000Z",
+     "source": "Melton & Moorabool | Star Weekly"
+    },
+    {
+     "title": "Chowdeck Raises $21M Series B to Grow Quick Commerce Across Nigeria and Ghana - أراجيك",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNFBUZlNMUzRGX2tfUW9aT0dFRjdKeEhWMUkzOUpUdDFrVnFlZ25RS2tUR2czcmY4MlQta1dYVUtSc1lkbU9YWUdCRHpCbFZzanZiSHAtU0dHZDExZmgtelMtRDRQWndzQ2RNa05KZ3pQTnNQd0tyQWlXb2ZvcXJxa2hZV0Z1TkZ3c1dsd2d2WXZxU0hGUXM0RFF3TnNzeFBrSHBIRndR?oc=5",
+     "at": "2026-12-05T14:23:56.000Z",
      "source": "Arageek"
     },
     {
-     "title": "Blackbird Health secures $32M series B to expand precision pediatric mental health services",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLTJRTE9zcGhrMjhuS2tEYmVoTTVsdFVkcWVLbzNYalhGNER1MVZXa0pmd0RHSWZLX2Z6SzRIVENUMFM4YUlQTG1DV2NIN3Q3TjFVbXpVVWlTVFprbE5aVFFDNkVLSEdGRjBLN0hPY0tkZE4wcTJWTlQtNXQ0azhlSHMzTWp3Z1FSV3RJX0tDVXBPNmZDbjh3TUYxQWhnbEtadmpPcHp4eXVkX2dYcHhzbWtJZE9pTXNJY0ZPa3ZpN0ZuZGZtblpB?oc=5",
-     "at": "2026-12-04T19:00:00.000Z",
-     "source": "Fierce Healthcare"
+     "title": "🚣🏞️ The floating markets of Southeast Asia: past, present, and future 🥦🥕",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qT2JFb3ZnWVhqLVBvYXVmbmo4SU51NHU5NVo4WjRROE5oci1OcmJDVXpJaFVfc2VtUWJnZHpTRWMzNGFTTmhuM1EteEkycU9ITFEwSFItUjNVVk0yaWE2TlJzU0xSbHVjUEtxQmlyalk1QkFvSHM4c0lR?oc=5",
+     "at": "2026-12-05T14:02:01.000Z",
+     "source": "The Southeast Asia Desk"
     },
     {
-     "title": "The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSGd0UTI3TnR4SkJSazZ1UXNqQS1PQ1hTNnBrd1lieUVfWENxQjFIaEs0UjctNTFuamRxeVdkRUJDUFhFN1FYVEVCVnFOeW0ycXk5YmY5am5WaWlSZy1pTTVwblhvNGJKcTkyMzdKWnhHeE5QdjJYWXBvSkoxU2FhMHpFMA?oc=5",
-     "at": "2026-12-04T18:40:01.000Z",
-     "source": "Crunchbase News"
+     "title": "Newmont Corporation (NEM.AX) stock price, news, quote and history",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BNjlGUFUxLTR0WGdiTDhabTQ0c1RvbTh2YzBVQk44M1dLSXpmSkwtRS1SS29Hdkx4bmRsZ1AwOUdIOWxWVDNDVjFPQmVoNlZIelB0eg?oc=5",
+     "at": "2026-12-05T13:23:32.000Z",
+     "source": "Yahoo Finance Australia"
     },
     {
-     "title": "Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SWlU2dDZmQWpJZHF2LUJsbzQ4U3VwYkI0OTZ0aTZQYWhtWVV2MDF4Y0R2bERWVXNhZ0xjYjMwaWF0ak9VcWVOZm04YjhJZWpDWGl5ZU9XLXF5NU1VclFnNklOVTB1b2hJcFpUazgzRWVxd0stRmw4UnJ3?oc=5",
-     "at": "2026-12-04T18:22:18.000Z",
-     "source": "The New York Times"
+     "title": "XRP XRP (XRP-AUD) Live Price, News, Chart and Price History",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4M0haeHNSSVVpWmhTOFlSNFFWeGpLZ2F3WXZzd0RucmdiLWpKUnFCWkd2U2FhUE12eEZINlh6Q05vZUxDck5qQnJkbWUzeXpWbENJTURR?oc=5",
+     "at": "2026-12-05T13:01:03.000Z",
+     "source": "Yahoo Finance Australia"
     },
     {
-     "title": "Learning the ABCs of VC",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0dVR0WXdOVzRCZEJvQ2dLaHc3RUxSTFdqdzV3ekdGZktPblliZkI2LUQzQmM4R0xleWF5ekVFcUxPVW1Edi15MHlkVl9XWWJTNFgzbjNWSjVDNlRCXzhneDJHREtHMVJ4MHVtYTVR?oc=5",
-     "at": "2026-12-04T16:23:50.000Z",
-     "source": "DC Velocity"
-    },
-    {
-     "title": "Weekly funding round-up! All of the European startup funding rounds we tracked this week (Nov. 30 – Dec. 04) - EU-Startups",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVmZ6YXFtUTBVcUo0VEk5NzlWbThiVTJaQm1hSk1CaVYxczNOTkRINGZrQXVWd2FyNExodVNMaURCVXU3WDBVOHpHdFIzM2RQbTVvbHd1S2xKbUMtWmE0b1dHWExfMGswOUtFT0ZUazJOcllOcV9UX2N2a3lpWGxqVGQzRUd2VmRHdTdHMDlzUXNfTjdXXzdiYXRUaV9maEp5UnBCUGlURkY4bl9GQjh6ZkI4bVB6YjQ2RkJ3d0d6RlgyWXZpS2w5YnFiNUI1TlZUazNhbg?oc=5",
-     "at": "2026-12-04T16:08:38.000Z",
-     "source": "Investing & VC"
-    },
-    {
-     "title": "Up to $650m raised across 15 deals this week",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQaDFIS0V4SEtFbGlfRHpocTduN0NZd0tTcnQxM3BtdHFZM2N2NjBULUVUcWd3M09BbDlmam5DZVZjY252LU16RTN3T2ZkVWYtOXVVdGZlVE1Mc29WazB2NXRrcW16d3V6X2ZTeWFYWl9nYTZ0c1ZDRF9GT2g1bFJRMmxmUG1Gbm5yV1pDS1J5TlAwZWV3bUw3RDY3VGlOMG93UU9jUFBCcVFRQTFWY19LSVplZktpOC0tdzZUazFxOG16eEJuQUNRaXFqVDZKS3lxUzVUN05ZQUFEakRWNXA1cjhDc3RnR28zdy1QSUdydXhzaVBINVhmag?oc=5",
-     "at": "2026-12-04T14:01:36.000Z",
-     "source": "FinTech Global"
-    },
-    {
-     "title": "Keeta's Saudi arm turns a profit, Ziina valued above $500M",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTVVqM1ZQQ2d5NG1wZGRpbjJOaEVDT2NrLUhLMk9mNkxGRE91Z2hGN2c5TGZIVFJiMU01Z0w3MjRGWWRDYkE0bkZVV21JYWtJc3djSkxEV28zbzY1dGk1UUpXdmZ2NWNnUmZCS0s0WWVXMEtZeVIwU2tWZTY1bG1xd2NqaUdRV2M?oc=5",
-     "at": "2026-12-04T11:42:20.000Z",
-     "source": "FWDStart"
-    },
-    {
-     "title": "ICYMI fintech funding round-up: Veridox, Initiativ, Derive, and more",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRnhiODBhV00tTzlxZHhyTWVtTzNCOXFpOEs5NTF4OUEtZXR3dnRWdWRtMFV0aUpEQWx5UVMzRE1rT1pSUnZWNTRRRjNaeWNJT25RMUx5XzQ3VndlV3lHS180SG0zcG1yOExHTXdjX3V1akQ3VldJVEswc3ptWmpUYzN0ZTI4SXdFYVZQWHVLWXAxZDdTX2NCclBzVVJxWENIYmRrU2dLeE9jZjdqanJuU3o2Y0lXSkMzRHJR?oc=5",
-     "at": "2026-12-04T09:00:29.000Z",
-     "source": "FinTech Futures"
-    },
-    {
-     "title": "Robeco wins emerging markets equities mandate from MLC",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10ZTJWWDlOVzVuczlmVTY2ZW4xUWxRaWNNeTlvUGltbkwyTko4cGZTRVd1dlllU1FNc2M5Nlh0dWMxQXJIcEFMYmNCSjhyMWxMdXBCUUxnVko4dnFrRVFMcmpGdEthd0pjWm5JVFJvLWFlOTl0N2pDNnB2a1Zzbnc?oc=5",
-     "at": "2026-12-03T20:01:32.000Z",
-     "source": "Investor Strategy News"
-    },
-    {
-     "title": "Consumers. Partnership. Progress: building better markets together",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRER0c0dZQjNlM2U4VTF1MlFhWGVWc3JjVGR2RFJxbWxOakk4UUVwYVlMWjlZd3dfbjBiTm9iRjJaeC1kRHFoaVNZQ3R5aFBrN0xYVUN0cWktQmtoY19nUmZGOWpoZDFwek91ekpzTE5WZmNsWWxPZkhwLVRTN2VyckdMZXBfZVVQQ0VVN01iNTVyLXFVdE9SRVVn?oc=5",
-     "at": "2026-12-03T19:15:19.000Z",
-     "source": "Euroconsumers"
-    },
-    {
-     "title": "Access to finance for MSMEs: evidence from three IDA markets",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN29sajlQbzVVVWhia0ZUZk9RNTNKZWlaUFN3cnVBMU5qa0dPNUFuUTBVUHByUG1rYnFXZUxfOEh6UUNrelVjMHVKd2JRZ3lUV2Z6WkdSODFsdkQtYTR5Tm02OFBNdlNKRURsa0xNbnYtTDI5Ql9UU2tkTHN1eXZhRV9kYmNEXzFmU2JNR1UwNlVVSlpTMWhFTW42VkVvOXZxN3JGdklycjlWSG9na3dyWQ?oc=5",
-     "at": "2026-12-03T19:12:16.000Z",
-     "source": "World Bank Blogs"
-    },
-    {
-     "title": "ASX set to edge up, Wall Street swings on Nvidia; Bitcoin plunges after encryption warning",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOFVrcW94YVJ1akxqWE5pUkhsQjJZTmtLaUZuc2FxamZJcC1pTW9iSEhmWXZ0cVFMc2U0dEZ0VzhFLVdHRS1ITGFFRGRJMi1UTnNzcUFLUG5GMmhrMlowclAtUWJSMnd2NlY2WnlQTjc1Ynh3YXVSaXBvbjIwcnBBdDZ2ZC04R3dDRVFWWHgzY0h1ajBhM05GYVp2eGtTU3JIak1hRmlFN0ZlempQZXhSbWlPME96YjFCTTBMbWh3bjY0TmdESzhFbnhGN21HM3hOOFdV?oc=5",
-     "at": "2026-12-03T18:14:39.000Z",
-     "source": "The Age"
+     "title": "Commonwealth Bank of Australia (ASX:CBAPI) Sets December Distribution for PERLS XI",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTFo4SXZ5dEh4UW8zRC1BSS1uZlFiYWVXeFhhMXdQLVEzaHFLMHRNcXN0UWFPRHgxdTJoWHgyOUtGQ3V3ZjVmUjBjeHZoUWFWWFBlYjI5X1dha1dLM1R1SmVhU3Jia2ZVQms1Vld1b2w1ejEzLXVoblJneDJ0LU1GY2p1YVBNd2xaSFNHdWZtYlFqZVk3QTh2OFBDZ1FUNmMyWms2TUloVUNxb1hGMmRjQkFsYWU5QjRj?oc=5",
+     "at": "2026-12-05T13:00:00.000Z",
+     "source": "Kalkine"
     }
    ]
   },
@@ -191,88 +187,88 @@
    "label": "Australia — business",
    "items": [
     {
-     "title": "Woolworths warns customers to brace for scams after data breach",
-     "url": "https://www.abc.net.au/news/2026-12-05/woolworths-warns-of-scam-attacks-after-customers-data-leaked/107465300",
-     "at": "2026-12-04T23:23:10.000Z",
+     "title": "Australians were swindled into letting the housing market become a proxy for the economy. How can Albanese fix the mess? | Julianne Schultz",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTG9aa2NXR1lHdnczY2tkWk02eUxKT21zdVV0UDhTaEo1ZldfOXp4dHRXd0RodTFWcDNvQmxobGtnTDY5dU5aLUZqMlV6REd3aHJTSXI0LUtfb0tVX1A5Q3lEYmxzM29Ld1IwR3dhcEQ2eV9NUkJwYnNwWnBBSmx5bDBjdVNqaXhLWHJ5SEhxMFI4eHlBTmhtM2ZIRlNPcllIUXBFSlR4U2l3SUJLcWM3UTdxdVpTeFlrX2I0U1NITllXa0VzYm1KUWlCWUJpWVIySUlvVXR3?oc=5",
+     "at": "2026-12-06T00:53:00.000Z",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Roberts Co’s new owner is taking the builder to London",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYWl2WVZraWJJTFd5TmlkTUdBZ2VEeWV0WldjVzJQcnlHZUh4QlA0QVZNQ2tOTUx2ZS1lY05kSFJIOVpBUHoySEZvN1NZU0xlblRFdVY5aDYwYl9nc0xqaG1UQkk2dk1fMEM2UnRvSXhtT0x4TmF1STBYeGxoTkVKMkQzSWI5TVNzeTdCSnB3S21YdGI3T3JYekF1ZUpyazFOdE44RnZabDlCWHlmVWhj?oc=5",
+     "at": "2026-12-06T00:44:00.000Z",
+     "source": "AFR"
+    },
+    {
+     "title": "An Australian family business used ChatGPT to challenge the seizure of A$80,000 worth of fireworks; the c",
+     "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNWjV3Ylg5bDNvazctbVdxcWtJRWkzRnRtWDZ1djRfdWJ5MmZtVGU5M1RCajdyM18tQzFRWnZvNXdhR0o0Y1FJN3R1dkVCN0NLSjFRMURtZTBVMlduakZIWkpQQ0RNWDd0RTFDSWgtTG5XclVyTDhhcHVsTF9qTEpVbWc2ZmQxNXEza2ZON1AtYmkzb1cxZEtWSlNmUHhJUHB1SFJCN29mU0lNUmFUSzdZYlU4djlMUjlzQ3RJRHpmV1pEN2V4NFlDSjZSeVl4UjMzS1pkU2lrNi1aRTVBTnQ3dE5GdkF6NTJyODlrbVVyaFVCdmN1ZHh4VERCUjRZUFdQTDA5MGVDcV9pYmhGeFR0c0VabEJiOGp2TlFBS0thdVFQVXV5MWU2Z2gwWWplUHdiYzNqdzBqQWNYYkx3Y3R0RWhIdjYyM19rUk90TGQwN1ZfQkhZbmtvZjZQUmM2NWxmSG94YkNQX0x4ZDVULUpacGVhVWpUZ0cwNW5qeU1XQ3RtdmREQTdjdXQyV3FjZ0xYZ0xfTEI5NTdyZ1JDN2diOEhIRzZHWXI2U2w4dV95Vklid9IBtwNBVV95cUxQcWZ5UzZSN1BqRk5NSUV4cEFnLVBBbG85VWZtSS1sTVhKcVFNd3lhWG5kaTZvWWFCZGpFS0tHM1FJTVBhVG9FZkk3MnA4QTlwSzhxLVUzYnpnUXVmMGd4NTBEY1NhTDBJWEtZclR5WHVxV19tdVp2ZFJpM1ZBbEM5WHZvbFczRGNuMnBfaGtiUGp1R1ZUMmRfNFFOSW91cURwa2d1cm52ZmFodk5nWFV1d2VlQ2VMckVWS181SWVkSEhwVGNJR2ZmTUZUbmJ",
+     "at": "2026-12-06T00:28:00.000Z",
+     "source": "The Times of India"
+    },
+    {
+     "title": "PM says it is 'in the country's interests' for him to remain as leader",
+     "url": "https://www.abc.net.au/news/2026-12-06/prime-minister-anthony-albanese-to-contest-2028-election/107467048",
+     "at": "2026-12-05T23:21:30.000Z",
      "source": "ABC business"
     },
     {
-     "title": "Viva Energy to receive $200m insurance payout for Geelong refinery fire",
-     "url": "https://www.abc.net.au/news/2026-12-05/geelong-refinery-owner-to-get-200-million-insurance-payout/107463464",
-     "at": "2026-12-04T20:00:14.000Z",
+     "title": "Victoria's Treaty costs $1.1 billion, but could generate twice that",
+     "url": "https://www.abc.net.au/news/2026-12-06/vic-treaty-repeal-economic-benefits-modelling-report/107463852",
+     "at": "2026-12-05T19:05:35.000Z",
      "source": "ABC business"
     },
     {
-     "title": "Warren Buffett's painfully simple investment strategy worked",
-     "url": "https://www.abc.net.au/news/2026-12-05/warren-buffet-simple-investment-strategy/107461590",
-     "at": "2026-12-04T18:40:48.000Z",
+     "title": "Welcome to the ‘spaghetti economy’: What your dinner plate says about the cost of living",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOFBZRFhUVEFHazQ0a2VWVktReG1iQ0VDSm8zOWU0ejJheFFGT1EydUhkQ1gxRWlxeC1iaEpiemM1U3J4clZFWWk1UUVvWEFub2dUUmtWU0dkUzFiQ0NOMExGbU42MVNXWVd3QUhYU2JTazd3aFJnTU5ubDlsOU5XTGkwc2NfeGNRUGt5czd5cmloWlVFUjdMeGNYVS0tY2Vwd3lxa2Fn?oc=5",
+     "at": "2026-12-05T19:00:00.000Z",
+     "source": "Nine.com.au"
+    },
+    {
+     "title": "Delicacy most Aussies have never eaten could net millions for island",
+     "url": "https://www.abc.net.au/news/2026-12-06/sea-cucumbers-trepang-hold-key-to-groote-eylandt-economic-future/107379544",
+     "at": "2026-12-05T18:30:00.000Z",
      "source": "ABC business"
     },
     {
-     "title": "Marco Rubio dropped the Nvidia bomb then watched a White House fight erupt",
-     "url": "https://www.abc.net.au/news/2026-12-05/scott-bessent-marco-rubio-and-howard-lutnick-nvidia-scandal/107450666",
-     "at": "2026-12-04T18:00:00.000Z",
+     "title": "The dollar danger Australia cannot afford to ignore",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPRWc4TGI3T3J3el9xUXdVMTNsbF9fLVJ5cnMySnppc3Q0aVBtSXJFYl9OMjQ5VGJMcVBJRl81eFNXUV9xYjBOYjY0NUxTRTRUWWsycUFyOTJhaWJGaklaRkV2N0FySUVYd0VHUEt0d203SlN6UjA5ckV6SC0wczVvOGhCbXRUNnBxM0lMcktXMzlGTnlCOU1qQUhfenVSeDlJRWFqVTlvaS12TVlmOGw2djNSMjdSZ28wZjVNU0JBdmItbG5IRGhPWGxOaDJFVkxpdnd6UFJyUkJZdGw2Q2FHN2NPaVhwSDJHXzk2M2U0ejk2aWcxREhlODJETEMwZkdxVTlINVBlTdIBjAJBVV95cUxQdks3dHRZTXJMcE1HTlhsUnVqd2w0ZzZZNTFaMkdXY1NacnZxeHl4M0NJN3hSZU5JYjhUVEh4WG96ekZQMF9GVUFVd2FOS1JWRERKaThWaWdzWDRCYkZXOG9TaVFIbUJWTmR4Nk1OZ0RNLXAxME9WQ0haV2Q2LVRZVm1QZjhDeWQtVFYzeDFURHoyaS13QXVZTTdmS1Ntcnc4cTBOaUxoX3U4bXRFMGc5Y1I4OVpNX3NNd3B6WEdyMllsTXJoZk9XN09fdVRmeE14b3djWDM0V0ktUmdsN3lUTFpqamhpVmhCLUZGMi1MS1Fuei1XYlpLSU9WWHdFQ29zQ3QtMjJaLTBGcXpi?oc=5",
+     "at": "2026-12-05T18:01:18.000Z",
+     "source": "News24"
+    },
+    {
+     "title": "Fashion designer details business struggles as Aussie retailers falter",
+     "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPMXVLdDFTMzEzdG83WWJia1h6WXJUN2FaclFnQUU3WHpDRFZaWEsxSTBWLXFwUVFhYXZsUl9CQTNfV2k2Z0xjRFRfNlgyV1MzVzVZT3NKUGFkSmZGekwydkVOTW1QSkhEZFJmczNUWU5oRmxaZWdXUTBXY0dkMVdKVDlvMFJCYmtHQ2tIMEEtRVYyTXl2bmdpTUV3YXBzc29jUWRLMnhndm9lQkhSYXJ6R2N6U3JRRDhMS29GcDBJNTdwSGdWRV9BMXR1Y0FUUTNUSTVkSUNKTWcwZTFBbmhNRTd0UUdpMjAtWTR1U0ZfRS1FczE0R0hSV0lxeTR6Z2haWGZTWTRKdFFoWEhkVEdGQVlXNGpxZjA4SWMzQlFDRk5Mc3oyWGJIM1VGbjJXMEE?oc=5",
+     "at": "2026-12-05T18:00:24.000Z",
+     "source": "The Daily Telegraph"
+    },
+    {
+     "title": "RBA FOI documents reveal financial contagion fears",
+     "url": "https://www.abc.net.au/news/2026-12-06/documents-show-risk-to-economy-of-private-credit/107461292",
+     "at": "2026-12-05T18:00:00.000Z",
      "source": "ABC business"
     },
     {
-     "title": "A visual guide to how Woolworths misled shoppers",
-     "url": "https://www.abc.net.au/news/2026-12-05/how-woolworths-misled-shoppers-accc-federal-court-decision/106692042",
-     "at": "2026-12-04T18:00:00.000Z",
+     "title": "Chinese robot soldier emerges as US-China tech war expands to humanoids",
+     "url": "https://www.abc.net.au/news/2026-12-06/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107446938",
+     "at": "2026-12-05T18:00:00.000Z",
      "source": "ABC business"
     },
     {
-     "title": "Trump defends Huang after Nvidia CEO's bruising Congress grilling",
-     "url": "https://www.abc.net.au/news/2026-12-05/trump-defends-jensen-huang-as-nvidia-stocks-tumble/107464998",
-     "at": "2026-12-04T17:11:59.000Z",
-     "source": "ABC business"
+     "title": "Alan Kohler: A lot of people are in deep trouble. It depends on who you are",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc1VrT2lBRkpmcGdyNE9aWnZDaU5rYUNYaTlwUmMxbnpvSEhXekM4MlcydlVSRXJJcHA4QkQxbzROZ1VIMFR4MFN5VVlJQ3hIRnJkUGxYVVBXM3p4LXNWQUNqclRRc01jMWRtSUh0Zks0YVhhZWVnOGdnVVNlTW9sV0lyY2JmdDU2elNuMVZvWmRYV0lzcnBkS1NjSGZjYnFIME9SRlVyTk1qcTF0SERvRU9XMWlKMFhQRWdYa2VaaU9WYlJVTVcyVUdVbmRkSnJxUTNTMg?oc=5",
+     "at": "2026-12-05T18:00:00.000Z",
+     "source": "SMH.com.au"
     },
     {
-     "title": "Indigenous harvesters praise sandalwood changes",
-     "url": "https://www.abc.net.au/news/2026-12-04/wa-government-phases-out-sandalwood-industry/107452688",
-     "at": "2026-12-04T08:30:14.000Z",
-     "source": "ABC business"
+     "title": "Alan Kohler: A lot of people are in deep trouble. It depends on who you are",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUXR0aF9RVVNnLUlHSUJDM3g4bEhWWGZfYTFJSHNCNjZKTl9aeVlWdHFuTFl4ZGJzUVpJT1Fhb1V2VDRsWGUxVVBnR3p3dEkzUDUyZWpKcVlWQUpFbVB6WF8zcTJua1I0ZDlremxHRGJVb25ic1dWakltdTBXU3BxMFZySnFlUXVCUkJrRTNOMU85M2R3Q2dMLXFzeDh4WVY0SkdkdTQ2OGdCd2N2YTJZOVNPa1VZeHhWQWRfMURNX3g2bEc1RHpadEVhSVVJUVRMejVISmMzRF95MU5GaEJRLTVR?oc=5",
+     "at": "2026-12-05T18:00:00.000Z",
+     "source": "Brisbane Times"
     },
     {
-     "title": "Cadia goldmine denies contaminating neighbours' land in class action",
-     "url": "https://www.abc.net.au/news/2026-12-04/goldmine-denies-class-action-pollution-allegations/107463148",
-     "at": "2026-12-04T08:18:00.000Z",
-     "source": "ABC business"
-    },
-    {
-     "title": "Hackers access 14 million Woolworths customer records in major data breach",
-     "url": "https://www.smartcompany.com.au/information-technology/hackers-access-14-million-woolworths-customer-records-major-data-breach/",
-     "at": "2026-12-04T05:14:28.000Z",
-     "source": "SmartCompany"
-    },
-    {
-     "title": "Developer closer to finding out where millions in missing deposits went",
-     "url": "https://www.abc.net.au/news/2026-12-04/developer-landmark-closer-getting-answers-to-missing-deposits/107462628",
-     "at": "2026-12-04T05:09:34.000Z",
-     "source": "ABC business"
-    },
-    {
-     "title": "Woolworths data breach has the potential to be largest in Australian history",
-     "url": "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078",
-     "at": "2026-12-04T04:20:18.000Z",
-     "source": "ABC business"
-    },
-    {
-     "title": "The biggest sales period of the year continues, but not all small businesses have a plan beyond it",
-     "url": "https://www.smartcompany.com.au/partner-content/the-biggest-sales-period-of-the-year-continues-but-not-all-small-businesses-have-a-plan-beyond-it/",
-     "at": "2026-12-04T01:35:04.000Z",
-     "source": "SmartCompany"
-    },
-    {
-     "title": "Woolworths loses major discount case as Federal Court rules against “prices dropped” promo",
-     "url": "https://www.smartcompany.com.au/retail/woolworths-loses-major-discount-case-as-federal-court-rules-against-price-dropped-promo/",
-     "at": "2026-12-04T01:15:58.000Z",
-     "source": "SmartCompany"
-    },
-    {
-     "title": "“Parents deserve more”: Collapsed childcare startup BubbaDesk’s founder calls out for buyers",
-     "url": "https://www.smartcompany.com.au/startupsmart/parents-deserve-more-collapsed-childcare-startup-bubbadesk-founder-calls-buyers/",
-     "at": "2026-12-04T00:56:49.000Z",
-     "source": "SmartCompany"
+     "title": "WA Local Jobs Strategy Hits 150,000 Milestone",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NdENXWmZzREVfVV9MOVAzX0Z3T092TWZFdjAxSW9ETk4wSTNDSDVvelg0VVJ5NUNVT0JOS1JUdXBRckVITFZjQ2lTOFJrWVpzTERVcHh4SXZMTHA1S3NxaGRxUTRwU1FuOFhlMTVXTUN3RjZ4Um5UbNIBfkFVX3lxTE1DU19mRFdwVWdVVEd5TUhtZF9fYy0yNEo4Zzc4MDNENDE4MEdmVHl3VHlEUE1BbE5POVJZUnlpYVVSdjdtNmhheUs1N2REOG5VVHdLa2h1a3dTT3MydGRWVDA2dE96OXJmcjE4M2ZWenNyZU5GVWhBVl9SVzlyZw?oc=5",
+     "at": "2026-12-05T16:41:51.000Z",
+     "source": "WAMN News"
     }
    ]
   },
@@ -280,94 +276,166 @@
    "label": "India — business",
    "items": [
     {
-     "title": "Huang's testimony opens another can of worms",
-     "url": "https://economictimes.indiatimes.com/news/international/business/nvidias-troubles-mount-as-lawmakers-flag-huangs-testimony-gaps-sec-filing-reveals-control-lapses/articleshow/136468512.cms",
-     "at": "2026-12-05T01:18:10.000Z",
+     "title": "Pakistan mine attack kills 8; 950 rescued",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/pakistan-8-killed-over-950-rescued-in-mine-attack-all-7-terrorists-neutralised/articleshow/136487450.cms",
+     "at": "2026-12-05T18:04:08.000Z",
      "source": "Economic Times"
     },
     {
-     "title": "CBDT sheds light on tax residency gloom",
-     "url": "https://economictimes.indiatimes.com/nri/invest/easing-foreign-investors-concerns-cbdt-sheds-light-on-tax-residency-gloom/articleshow/136464994.cms",
-     "at": "2026-12-05T00:00:00.000Z",
+     "title": "Nifty50 firms' workforce leaves inclusion behind",
+     "url": "https://economictimes.indiatimes.com/jobs/hr-policies-trends/pwds-remain-on-the-margins-of-nifty50-firms-workforce-only-20212-of-nearly-5-45-m-employees-across-these-cos-are-persons-with-disabilities/articleshow/136486904.cms",
+     "at": "2026-12-05T17:50:14.000Z",
      "source": "Economic Times"
     },
     {
-     "title": "Tech cos fired less in India & lesser with a silence",
-     "url": "https://economictimes.indiatimes.com/jobs/hr-policies-trends/oracle-amazon-microsoft-layoffs-2026-companies-fired-less-in-india-this-year-lesser-with-silencer-on-tech-giants-it-firms/articleshow/136464210.cms",
-     "at": "2026-12-04T19:10:16.000Z",
+     "title": "Mercedes seals labour deal to protect German sites",
+     "url": "https://economictimes.indiatimes.com/news/international/business/mercedes-reaches-labour-deal-to-secure-german-sites-in-cost-row/articleshow/136485813.cms",
+     "at": "2026-12-05T17:06:41.000Z",
      "source": "Economic Times"
     },
     {
-     "title": "A global fragrance maker is bullish on India biz",
-     "url": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/indians-enjoy-the-fragrance-sales-to-double-in-five-years-iff-ceo-erik-fyrwald-estee-lauder-procter-gamble/articleshow/136464189.cms",
-     "at": "2026-12-04T19:02:16.000Z",
+     "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVU94dFhyMVNPZFBOeklEbER6NHMwNzZpZDdzamhwdXpTYWZjWkh1cVN6WFhGV2UxZWlyVEZrOUlRak5NSFQ5UWstcjFjMHNzWFNuTzZaRUFVWXVhM0YzU0F6clJYMWp1VlBSOTV2SEdTYlVFbTZkYTJQMzYyNzRZWllNaWhDWFduSmhKcmxicm51d1JuMGVjR3R3?oc=5",
+     "at": "2026-12-05T16:49:33.000Z",
+     "source": "Inc42"
+    },
+    {
+     "title": "Saudi urges civilians to evacuate oil facility",
+     "url": "https://economictimes.indiatimes.com/news/defence/saudi-led-coalition-urges-civilians-to-evacuate-oil-facility-in-houthi-controlled-sanaa/articleshow/136484469.cms",
+     "at": "2026-12-05T15:32:45.000Z",
      "source": "Economic Times"
     },
     {
-     "title": "RBI moves to end confusion over forex laws",
-     "url": "https://economictimes.indiatimes.com/nri/invest/rbi-moves-to-end-confusion-over-foreign-exchange-laws/articleshow/136463547.cms",
-     "at": "2026-12-04T18:35:56.000Z",
+     "title": "West Bengal plans 24x7 shops, limits workday to 8 hrs",
+     "url": "https://economictimes.indiatimes.com/news/india/west-bengal-proposes-24x7-shop-operations-limits-daily-work-hours-to-8/articleshow/136484153.cms",
+     "at": "2026-12-05T15:24:03.000Z",
      "source": "Economic Times"
     },
     {
-     "title": "SpiceJet woes deepen as flights suspended from Dec 5",
-     "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-woes-continue-as-airline-suspends-scheduled-flights-for-six-days-from-dec-5-to-resume-dec-11/articleshow/136459452.cms",
-     "at": "2026-12-04T16:08:05.000Z",
+     "title": "Arunachal govt offers talks on Siang dam row",
+     "url": "https://economictimes.indiatimes.com/news/india/siang-dam-row-arunachal-govt-invites-student-bodies-for-talks-on-release-of-arrested-students-capf-withdrawal/articleshow/136483932.cms",
+     "at": "2026-12-05T15:10:10.000Z",
      "source": "Economic Times"
     },
     {
-     "title": "Only 6% of India’s new tech startups are profitable despite $88 bn funding: Report",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSVdLSUFEZjgxTHQ1c0hlR1JfOFhLcklsVlQ0UE01VjJQOTBQUjhtSDFGQjBzODViQUJrUjVOQ2kyVFB3UHdnVXJtcF9UdzJJSVc1bXJQSHFyMDA5ZWZiTkdrUG4wMjZ2cVlXeTFiWXpCcjJxdm9CWXR3SEtPN1IzWmNEMW1EM2NwbGswaFRSZFc0UFZoUWlyd0VoeExId3FxXzhvRFkwdlNGYW1WZkJJNXp5Rm96UGwzcm45S0UxdGhqeHJVQlphOHFjMTh1bnRsU2FUMjlJYW45ZF93WHBjTFJDVzNFUXVKT2tVeTRFd3ZoQlBqREo40gH8AUFVX3lxTE5qWC00WHhoVW51RDQtMTBpckFKaGoyZzJ6emZENHoxXy1OVENUamdXQkNuWGZvOHZaVVFWQWUzNVVqTklENkpTeWtydFJGZko1MjdFNUxXWXVLUG9iNS1NSHZZLXI1TEZXNGN4NEhER1YzVmZFblJuVXB3Vm5zSlV4MFpGLVdyV3NaQU1kTXYtM3c1Um4za2RhZDdieDY3Wnl2VHc1ZTh6VHV3LTVqaGNZSHFGN2NfVnRtM2NlcTgwd0hzRDktUm02Mk1CbVlvS3RrWU1BYjNUd1d5cXQxRmpDV1hLU2k2TE5HY1NnQnVBQWZhbnVZYWNxMldGUg?oc=5",
-     "at": "2026-12-04T15:35:00.000Z",
-     "source": "The Times of India"
-    },
-    {
-     "title": "Jet Airways, Naresh Goyal named in fraud chargesheet",
-     "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/jet-airways-bank-fraud-case-cbi-names-naresh-goyal-former-cfo-in-rs-4085-cr-chargesheet/articleshow/136457192.cms",
-     "at": "2026-12-04T14:23:40.000Z",
+     "title": "Traders urge govt to intervene in SpiceJet case",
+     "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-flight-cancellation-traders-body-urges-govt-to-stop-fresh-bookings-ensure-passenger-refunds/articleshow/136483986.cms",
+     "at": "2026-12-05T15:03:37.000Z",
      "source": "Economic Times"
     },
     {
-     "title": "India Accelerator partners with Orion Startups to bridge gap between Indian and Latin American Startup ecosystems",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNR1dVUEdCWUdnWWZRQWxnWU1PT0lRTERoNzJrWWd0aDQ0VzNXMmdHOWp4bEd5NW1DZ1pvVWRaczV1VWxzYUxnUkFlRWNaUGhwTlNZVDlENGQzM1l5cl9OMDhDOENpUGpZVHBtdUhLSjE0TFk2RHNJLUwtMmdhOU9paXBJSnZveVdTWXJjOVlzWXFCQkFNYW5TNVFWdXI0SzAtX3d1clRpenlHUEF0MDJRZjhwR3dqM3BzYWY3STVzM1h3dEE3V2I4WHlBcjZ2TkRrcnc1TEZROEFnd0hkSUE?oc=5",
-     "at": "2026-12-04T14:21:31.000Z",
-     "source": "TheTechPanda"
+     "title": "PU alumni, industry to be roped in for proposed Rs 1,000-crore startup fund",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbVhYd1NYWWpDTDJTZTZNMFIzWkZldTY3d2FpMEdyZEhLTlBjdWNWVlZBVU1LYVZDQ05VRlpET1hXRGo4cW5aSHpOM0N5T2x3elp6VTZxZWRfaWpDb3lLQ1RBektHaUh0WllzSnFIUzNob2JpdTloMWFlYW9sdXozdzlCX0VTMGR0cmFUdkNYZ2Z3WXIyTkxzb2FBeXFMZDAyR0dodnJWZFlyelpGR3dTbmFBbmwxaG5xb3Zr0gG_AUFVX3lxTE1EbTVyQkVROXVOaE5GYlo4V1VvT3dIOUhZSXltMzJfem4xQTYtUkNaSWd2OGpWbktnalVLbWpTaTJlRVA5RDN3dF9qUFM0RWszVEhaRlBtNnRuNFdwWXBBUy1aSTF0Vm8xMXo5ZjhSQV8wZURiOXBJU1QtVkZlTGl6SzlFUkpBLXIyN0FjM0VsdjZXM1ZmaXRYSEtmUDNCRVdlNFdGUEV0bU5RdWF0NTNIZ0pMaF90SnV5Qk85NUFn?oc=5",
+     "at": "2026-12-05T14:54:28.000Z",
+     "source": "The Tribune"
     },
     {
-     "title": "[Weekly funding roundup Nov 28 - Dec 4] VC inflows into Indian startups see modest rise",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQUdXaUV6bklJcjQ1aHRBN0FxRjROMW0xMk1WSUVJNklFS3BoVjV0U1N0dUF4SUo5Y1JyVV9oM2ZYRDRiNWtSQXRNOXpNSC1Od3lmR2EyRnAyRlBzMThkWE9lSHdCX0RiamdUQTdEdzdObWJmVUFUU2FiQVBPOGZoQ09pYW9mU1RmUHphVC1LUEtXaDRBWDZPSVlxTUY5al9LTjJheUt0SQ?oc=5",
-     "at": "2026-12-04T13:51:48.000Z",
-     "source": "YourStory.com"
+     "title": "'Cant' betray Didi': Kirti Azad on backing delim bill",
+     "url": "https://economictimes.indiatimes.com/news/politics-and-nation/i-cannot-betray-didi-kirti-azad-defends-backing-womens-quota-bills-denies-ncpi-links/articleshow/136483044.cms",
+     "at": "2026-12-05T14:22:13.000Z",
+     "source": "Economic Times"
     },
     {
-     "title": "Cabinet Approves ₹10,000 Crore Startup India Fund of Funds 2.0 to Strengthen Venture Capital Ecosystem",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbXlWRTZwaHV5X1NId29mcVV2enRBWmFGbWIzajRxNWpTOExUYV9YZEdzRHc3T0lEWDZ5MDZQT1FGQmZMeDFWLVRZZXBEeGtuenlqTHZMYXUwZzk4cE9wUE5tbjdfUG1HQmFPQlNaR3Z5cHZ4c3JLOUh2THNxMExNd3RSSURJRk1SNjVYTzRiV0FFczhwcEIzUnVueWJzZnhaSjB6am1JUEIxcFVyN0x6a3JRWk9FcDRsM3pRTFdqVkxOQjljNnRZS2FmaE45T043emFOUUNvb09YSTI5c0lOdkk5Vmw?oc=5",
-     "at": "2026-12-04T13:31:29.000Z",
-     "source": "Indian Startup Times"
+     "title": "LTCG, STT relief? FM says govt weighing suggestions",
+     "url": "https://economictimes.indiatimes.com/news/economy/policy/ltcg-stt-tax-relief-on-2027-budget-radar-govt-examining-industry-suggestions-says-fm-sitharaman/articleshow/136479475.cms",
+     "at": "2026-12-05T11:58:26.000Z",
+     "source": "Economic Times"
     },
     {
-     "title": "Indian venture capital firms chase ₹132,000 crore of govt-backed funds",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcHIwUWEwLVZHakMtSkc2NGxtRTdZZ1NJYjg0aVZrSXF6MG94ZWNxNE1XVm9LMTA1c0JCOGJWOG51aUFoREV1VEUwUTVnVWo5QUVSTFhNMjlZaWg0eVZKRnhuUVRobF9BTlVJVkRwYXNjcTFwSHktY21Oek42OEo0U25kUEh5UjhMel9nZDVzbzBvQ3VPdy1rLXZaUUk0ZU51blFpX1dZSkU0TDRZcFJSd2F4VHVvVFlCZmd0ZWZod0NYZW4xVF9RcU5SWmxtSlM4b1HSAdcBQVVfeXFMTUNTbExGalpPZlEwLVZrd0EtSW82SkJqcFlUaFRlYTZyMno4a19nQTFONTNhaVE0bjJHWjM5elNpb2I4UG56U25WR0ZvY0N4QXhjdWp5QzhfX1ZaRHV5T2RiTWlWRFozbzdQV1A4V21Yd3poZTEzSmxBelBWU2w5TU9JalpwYUVoblRhRHAxT3pibDh2RXctdGFMLXpPUFpaVUZUQ0JJb3F0WlA3YzVQSmRNOWIxWjNLekV3YWYyQVQxVTltWXBwMXpINVBEc2I5V3kwU0owWGM?oc=5",
-     "at": "2026-12-04T12:45:13.000Z",
-     "source": "Business Standard"
+     "title": "Burn, Bust & Broken Bets: India’s Startup Shutdowns In 2026",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUThteWFUZnBnRUoxdW80bHc3RzJDTUVhdUkwQVpVdEVzbVZNV0puU24wM0dvdGw3TG81R1RCLTNQOGhvSHR3VUZ1Y0ZiSVVXNEh5dXJSV0hmdWRHeXhOVU1qTlV2d3RNelpta3N1c0Y2TXdhdUZ0T2tRVzg0Wm1HWVJQbms?oc=5",
+     "at": "2026-12-05T07:24:00.000Z",
+     "source": "Inc42"
     },
     {
-     "title": "Physical AI In India: MeitY Pushes Robotics Innovation",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEVzQUdrRE1HcFRmRmRXcC1QWVZSSnBhT2NzWFJ1SkduQkcyWHA2d0JuZFctcDZyeURycjhCUEtyZFFYZHY5YVZCbDVjeDdwY254QXg3amNURmd6aTJxVHgxelR0dG9Pb3daUXJySkI1ZVNOZTFaeXNKRXVRT3VGenA1LU9Fdw?oc=5",
-     "at": "2026-12-04T11:07:13.000Z",
-     "source": "Sarkaritel.com"
+     "title": "Funding and acquisitions in Indian startups this week [Nov 30- Dec 05]",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNXk2c1c4U1g5V2d5eDNGQmxrR2xQb0hwcnNhWnZyOE1fZmpGTHlwRHI2cTJCeldvNGI5NGJXRDdOMVJHR24xOXNKZzg1eDRQN0JhUjR4RWV0X0lBTHd1b1Z3X1dVYUZ1LTVPR2dzZTNmejk5U3JYclpna3l0SUF4djRNR012anlDVTJuVDZUc3dJenVIU2dkdXA4WnBaWmN1dERlUHhlRDhkN2RRckdvTVZDbFpmbjY0NURVUVBockR6cmdIUGU2a3M3NkRlVGF3MzMzeEp2S0dkVjFQaTFIX1BR0gHiAUFVX3lxTE81eTZzVzhTWDlXZ3l4M0ZCbGtHbFBvSHByc2FadnI4TV9makZMeXBEcjZxMkJ6V280Yjk0YldEN04xUkdHbjE5c0pnODV4NFA3QmFSNHhFZXRfSUFMd3VvVndfV1VhRnUtNU9HZ3NlM2Z6OTlTclhyWmdreXRJQXh2NE1HTXZqeUNVMm5UNlRzd0l6dUhTZ2R1cDhacFpaY3V0RGVQeGVEOGQ3ZFFyR29NVkNsWmZuNjQ1RFVRUGhyRHpyZ0hQZTZrczc2RGVUYXczMzN4SnZLR2RWMVBpMUhfUFE?oc=5",
+     "at": "2026-12-05T06:42:24.000Z",
+     "source": "Entrackr"
     },
     {
-     "title": "Call for Applications: DST NIDHI-iTBI Ignition Grant for Innovators (India) - fundsforNGOs",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONHFubkJIamF4ay1hdkNaaUR1SE9lbmdZcDNPNlQ3bDBoT0ZNMHA5U00zS1VxNExIRkZyNmNwd3RDWlZZcXJmUnZkdHl0ZG0zUUhuZVNKd0dTVWFHdWFaQ25Nc0FpNWZZSEl2aDhpQVk2SDZTaEZqNnM5MTlkZU5jQkx4eGN0MVB3Tl9YeFdhS19nRTI4cksweHN1MjZudXNGV21nOU5UdHVQZUFQNnljdWY0ODFzNUd1dHFF0gG7AUFVX3lxTE40cW5uQkhqYXhrLWF2Q1ppRHVIT2VuZ1lwM082VDdsMGhPRk0wcDlTTTNLVXE0TEhGRnI2Y3B3dENaVllxcmZSdmR0eXRkbTNRSG5lU0p3R1NVYUd1YVpDbk1zQWk1ZllISXZoOGlBWTZINlNoRmo2czkxOWRlTmNCTHh4Y3QxUHdOX1h4V2FLX2dFMjhySzB4c3UyNm51c0ZXbWc5TlR0dVBlQVA2eWN1ZjQ4MXM1R3V0cUU?oc=5",
-     "at": "2026-12-04T10:30:39.000Z",
-     "source": "Grants and Resources for Sustainability"
+     "title": "Axis Bank sharpens focus on deep-tech; targets banking relationships with 1,200-plus funded startups",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OTDhyNmd1aVJOdXMzcmtLcGh0ZW1TdTdOQTdXa1h1aGp1RGJuSEhvZVROSllDVnNTNlFSSW9mRGRtZEZEUlExODRUcU5MNGNNSndidm1xMDhjSVZCSmZ0UVYyeXc0U0lwUUpSWnZR?oc=5",
+     "at": "2026-12-05T05:49:06.000Z",
+     "source": "MediaBrief"
     }
    ]
   },
   "nepal": {
    "label": "Nepal",
    "items": [
+    {
+     "title": "December 7, 2026: Nepal A vs Bahrain Cricket Prediction Market",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMS1iN2JfcmF6aWFraXE3aE9rV21oVWVHV0NpNWo5TjUtaVFNWEw5NFltVVZ2MXh3LVYxR2hER0poMWhBQ19MYlNtY3JLZ0hHa0NhYmFQU3JRZDhjSktubDdzRm9jdjZzN2NxZ2M5RDNDSmx6VHJNd0NoLUdZLVRlN2lCbTFtTENJQmpLcTNhcENkOUFONnVpTQ?oc=5",
+     "at": "2026-12-06T01:15:35.000Z",
+     "source": "Robinhood"
+    },
+    {
+     "title": "Asia, Nepal, Indian Expedition to Mount Everest",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVGIyYUJIc0hmMXNXUThuMk1OTDdFczhmc1Vrd3U3NHVYQlRzb1pPVDVHUTdqRUtWR1JMZ1FCQjRFdXVjenVUQS04b2RrNnMyV0laTmQ2Uk51MmpnUFpqR2M0MVhXWnNOdXdGOU1HRllRd0lXVnBuVXBrYjloaWFEUkliSnluTW1jUjVJNkZmaUdhTm0wTmo4X29B?oc=5",
+     "at": "2026-12-05T23:42:22.000Z",
+     "source": "American Alpine Club"
+    },
+    {
+     "title": "Asia, Nepal, Attempt on Himlung Himal and Ascent of North Peak of Manaslu",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNV3QtQmN4cHlMZHFVaUR3WVJNLVJHNWRaSVg4UGphTE9EWl9MOVFTbWN5VGFrclV1eG5zdDV4WVBIdHNWelczRTBubEpveVFXeGVtOFMzcFF2Z21lYW04dEZBUHhYQTUzZXFfYllQTG1tcEhENTZLOU40VmRkQ2dhSTRCa2VLeUg3WFlqYTBWa3huQXRBZTNTREdzbzdqS0k3VmpUd3JGTndZNUpBZHJKdldvRTlLMDc2dUpITQ?oc=5",
+     "at": "2026-12-05T22:09:09.000Z",
+     "source": "American Alpine Club"
+    },
+    {
+     "title": "Asia, Nepal, Makalu",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WTXcyRDRmMDI0X2cxZ2dQNF9MWm1JNUZZLTAtVjVLRjQ2b1dxdHRyYnZnTVNHZHcyaWRzVUtKVEgzemZHaG9SYlAzak9ELWx6ZGlUUXN2ZTRiWFFsNFhnTHVkXzVmUU5JMldtZ1Q4NHRqbTBE?oc=5",
+     "at": "2026-12-05T20:48:54.000Z",
+     "source": "American Alpine Club"
+    },
+    {
+     "title": "Asia, Nepal, Cho Oyu",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoLUNjMmluUzdyTG54VFRIY2JCbF9FeHV1WjhKV1hBbnpMNEtHWDJLcFVpXzJadnNhbUxOR2lRVGlRNXJ3cDhybUF5NmJ6RHYzcDB5M0RNUDhwVE0wdVdlTDFWWk92bngtaUx0SHpWY1BtQjVKcWc?oc=5",
+     "at": "2026-12-05T20:46:48.000Z",
+     "source": "American Alpine Club"
+    },
+    {
+     "title": "Asia, Nepal, Everest Attempt",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdlh4YUFxUy1tYllRTjJXQXdDTUpRamliS045dmpseG84cExmRHZjbmNmNGwzUEQyTXNZcUNXYXBWNTVRU282alNuOTU3eDVqcTlXMjF1MXR0NkxfVmJmeXd6dVJaRmVwT0NuN0xHX3NrLUtHZDZYUjFwLWFqMV9pOXJrRVE?oc=5",
+     "at": "2026-12-05T18:26:31.000Z",
+     "source": "American Alpine Club"
+    },
+    {
+     "title": "Asia, Nepal, Annapurna and Dhaulagiri Climbed by Tibetans",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMjdpdFF5TnpZUjJiUkFTd0hMTzFZX1AwX1pIVHAzMGh5TTlnLTlVVlZfMkxaSk9WZkFXYlZJcG9NQjZnUFU2V0RMM243REY1VjFiZ0V0X25SWGlwc2pMRncwM3kxLUlpXzJpZ2wyUjg2WndtUkhPNXVyV1ZqeDFvaDA1cEtzZ0tpSGtWTFVCNG9yaW15Q2NYVVF5RjlIYUJMamZfQktvMA?oc=5",
+     "at": "2026-12-05T18:26:30.000Z",
+     "source": "American Alpine Club"
+    },
+    {
+     "title": "Asia, Nepal, Western Nepal, Janak Himal, Nilgiri Northeast, South Ridge, Asceng",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHNrV0sxZFNoLVNVYmVOWW9QQU5DWWo0djBSNzhVeWZ6bUdzMUt5bXI5a3lQVlR3NlhjSDRueUpzX2ZJX011LVdYYWtUOVUwNHgxSVVJZjRWVVBKNHhvQmdVcjhrbFAyX3VMUnk5bTFJLW5xUFRyNnZWSVNZNlMxa0QxdzNGMHF6WDRTeUFqMC1xSFRNNm1YbVUtVkkzRlZ2dTVJeXVIVW82bkdNWFA2OEJCZnFpNVFSRjR6cmw2bw?oc=5",
+     "at": "2026-12-05T17:58:15.000Z",
+     "source": "American Alpine Club"
+    },
+    {
+     "title": "Asia, Nepal, Himlung, Attempt",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaERraFNiNzNCS1hTeHBSUFJBZW1pZ0tvdnJ3QmxNaGkxZW1HQXV1aFAtTUlrWmgzWFlqMGljcmVKczBsYjkyUDNwSFk0RWRtVFUtNEY1NzlkSUo3S1RscXNJZHAxZFhPWW9JVHhJUGxLRzNTb2p3Ni1xZGtSVzlVMll5aw?oc=5",
+     "at": "2026-12-05T17:56:20.000Z",
+     "source": "American Alpine Club"
+    },
+    {
+     "title": "Nepal flood survivors seethe as aid lags 100 days after thousands killed",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZzNTYjctTGtMSFhQNTFTOE1hU3NYdE5ySnRQOVZ1Tlc2X29HMjlHM1BNTzVjMFVUSUswVE5vQzhINUU2ZUY1a0pBSzNnMW1iTzByeVFXQWFhV3VFck9DS3BWeDdvdVdDTm1MRWQydDBLX1dienNUOGt3aVVxbVhSaG81R0ZxampsOV9hOWFhUEs2dkdxRU5aSzhrZm13Q1RYMkwwRXUwZkpMRGpIaHM5WmdwVXBYNS0xeGhfOTdYV0d2UjjSAcMBQVVfeXFMUGczU2I3LUxrTEhYUDUxUzhNYVNzWHROckp0UDlWdU5XNl9vRzI5RzNQTU81YzBVVElLMFROb0M4SDVFNmVGNWtKQUszZzFtYk8wcnlRV0FhYVd1RXJPQ0twVng3b3VXQ05tTEVkMnQwS19XYnpzVDhrd2lVcW1YUmhvNUdGcWpqbDlfYTlhYVBLNnZHcUVOWks4a2Ztd0NUWDJMMEV1MGZKTERqSGhzOVpncFVwWDUtMXhoXzk3WFdHdlI4?oc=5",
+     "at": "2026-12-05T17:48:08.000Z",
+     "source": "myMotherLode.com"
+    },
+    {
+     "title": "Domestic production, export growth top govt priorities",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55ZXVmZFdtX2lvZmhJbHV3RURFZTJlNEVQcXlsYVdIb3c0M3ZfTnJ6TTFZSjhqXzRzLTA5WnFCLW5qU2VWeWRtWk10ZnlDQTVk?oc=5",
+     "at": "2026-12-05T12:18:51.000Z",
+     "source": "The Rising Nepal"
+    },
+    {
+     "title": "Overcoming The Fallacies Of Economy",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15a3BNSUR1dzBYaWNYd05DQTZnNFBiYTRMWGNWdDRQbU9EcFRNdzZqUWJBSmh4aFJsSFhvWGd5WjZON2lNREhtd1hvdmY5LTht?oc=5",
+     "at": "2026-12-05T02:44:29.000Z",
+     "source": "The Rising Nepal"
+    },
     {
      "title": "Transforming Nepal’s Seed Sector: Connecting Seed Production, Markets, and Digital Innovation",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOUh5SExweTQ0SFl5RlJtdFNiLVdEMHZsTGgwcFZQVlFGQ2swS0Z6NTBPOXM1LWdUa0JQZ0R4ajdRakg1ZGVnLTlrbjJWSmo4Q1g3VjhVUUNua2pZMG9FbXBnT3plRDNuSkVfWVpZVjE4NTdYeUNCN3Z3RVgyRkNsX0FxeGtRemNqTERGME1NMm84eUpyeUFKMFBka29xMlNMZzJrR0lGYmo5UjFvUmJHUi13aEFxYmpuWUgw?oc=5",
@@ -379,78 +447,6 @@
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOW5CMEJ4a3pzVUxneUVFazBEcDhJdWQzX0hmcDVMRWc4Z18wNmxLZnAzV0NyTFVDdUxadE5XOWlUdV9RUEZzXzFQS0V4LUNGNlJ2OVNsYlVlZHVkSk1Tc3FqanVnMmxOTTgwVndlYlE3Y2NfanRYYXMxczdjdTFmNVJFNGVRWmhPRTU3WVpDV3Izclk5ejZnR25EeTVtUGVDcUhwZnl6VFk4RUw4TDQ5X21LeHI2TjZIMHF4T2Rn?oc=5",
      "at": "2026-12-04T20:15:25.000Z",
      "source": "The Hollywood Reporter"
-    },
-    {
-     "title": "Over 2,700 people remain displaced 100 days after Nepal floods amid winter: UN migration agency",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN1c2MXpqRi1VS3g3ZnZHSTBvRjc2bURWWkh3ZEJVZ0dCOUdFVkVaTjNyM2RhTFlTaGFYQVFFeC1DWjBZUzJpTWtKdnBuWnl0MFVsSlVoSzBxQURUMC0tVjQ4UzBUVl8tQUtyd2NqcVJ2anpZS3FQQWEyYTlaMmlQNTFGMXJNRzQ5UHR4RGhBSnYtdENhaXlBcHVfNmtEZnJycWNGTVFhQV9Bczg5Nm5ualdtb1FtZmtwRHFJRDJad1pxOGJEbEszV0V3?oc=5",
-     "at": "2026-12-04T19:44:27.000Z",
-     "source": "Anadolu Ajansı"
-    },
-    {
-     "title": "Finance Minister Dr. Swarnim Wagle Emphasizes Shift from Traditional Business to Modern Production and Long-Term Enterprise",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTHZuaDdSRlN1WVpsdnp4UzQ0N2txUXlBLXFvT0JQZ0FYWGdobTNrMkhyeWdMak5Kc3MzbjEySDRGTUh6MmRHVV9LenV2S1B6dlQwNFZ6LVBRMmR2ajdvWm5yWjJvWWR0b0FIaW1Gakc0MS1GZ3NzLU9Zc016Ukl6emMyRnAxVnlxTnY1Zl9YeDBDSDNmU1RXcm9VRTJHdHVIaWd2Y1RQNHFkSTR1dkxLZ1NINWwtR3NJaVQ0eVpKUkxyM25LQzBoOF93c0NKTlFvOUNaMFYxdTRYdUU?oc=5",
-     "at": "2026-12-04T18:48:46.000Z",
-     "source": "Ratopati"
-    },
-    {
-     "title": "Stress on promotion of Nepal-China economic and trade relations",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zcklCN0Joa2VDdk85WmVMYldTNHVOSzlFeFFVVlV0aFMwWVpob0p4anhiV3JLN1ZkbGFaMjZlQXhWYnRXR2pzMXJCYS1IX0l6cUNrNjhn?oc=5",
-     "at": "2026-12-04T16:58:58.000Z",
-     "source": "The Rising Nepal"
-    },
-    {
-     "title": "Nepal Confirms 3rd Worker Killed By Houthis In Saudi Arabia",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nQzRmSjVoSF9rS2R3ZTl0NDZXWEVEVjN0Z3UzUlhUUWRuVkpPcmF4T0VHVTVJVWRkeTZzTXZMQkxBLWFWS3RDR1A4SlpNR2ZNS0RnSjVrVWRub0U0NGNJ?oc=5",
-     "at": "2026-12-04T15:55:07.000Z",
-     "source": "https://houseofsaud.com/"
-    },
-    {
-     "title": "Nepal declares 3,915 people missing in floods to be dead",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUlVlR0Z0alNLS0lIbXI3Rjc4bU80VjBoaV93UzJVU1JxNjRkQk1JaEw3b0ZySzJsd2JTb3ZIdzkza196ZXRleXdLQXlTUUlvb0tqbGlrS0o3ZjdHa1l4RGxlY3lMODR3Nks0M0U0X2tGNUtWY1RjRDNvNW83cUFwWW81c0tFbklTa2xlVDA0bHFaUG9pb1ZDT1d5WnpNZU10?oc=5",
-     "at": "2026-12-04T15:28:19.000Z",
-     "source": "AsiaNews"
-    },
-    {
-     "title": "Asia, Nepal, Kangchenjunga",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZGlDYWhUWnNhTlpCdGxTRS1uNGstSWdlOGpMTmpNSkhfNDJ6N2t6MHhNb0R4dlVwS2hMUzZGRkxpZDR6eUNiM2k5VDQ3RXU1VWpWcndSb043UEJ6MEFLWWdHaHRJa3BYT1hCX00wMVVMSjdoZndfcWJJWUtrdDRjVV9qYlZhNjE3bXRqTg?oc=5",
-     "at": "2026-12-04T14:40:38.000Z",
-     "source": "American Alpine Club"
-    },
-    {
-     "title": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ibkFtWnNVbTFGcUVDZ2VtRWlJQ0NoUWd4VnNRS1JKaWVRVnpUQkJfQ3JDWUUzdHZ5Q05LcklLR3ViY0NXNTVKMU1PRy1UMGd4Sm02RG5UbUg4Q3BNYVpRYVpWNWo1SkYtZ0hIYURzSXE5c3c?oc=5",
-     "at": "2026-12-04T12:38:52.000Z",
-     "source": "The New York Times"
-    },
-    {
-     "title": "Between Loss and Recovery: 100 Days after Nepal’s Floods",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWJORTlxbkhZcDQ2b2s4bS1ROVg4Si1FLXFYNWNsWDlkX2lCY2RJZ0JPWHRjeUJVelB6QURJLVZ3YXJOMFVuV0F1TEVhUUJTXzVHVXdvMnhVQnhLX3lyVWxua2M2WG9FaUJzZW1KTlVLX0RJa1kzdHNBY2d2eUtlWGd2bGRyUmNKb3h3X3g4SmJWS1JY?oc=5",
-     "at": "2026-12-04T12:25:26.000Z",
-     "source": "IOM Storyteller"
-    },
-    {
-     "title": "December 5, 2026: Nepal A vs Thailand Cricket Prediction Market",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWTMtUnpCYVl4blVoZVRPZHNmRlN2ZExCTzljcHhJSGh3bGdFWWMtMFNaNkdaV0JqM0d2bVNscmtfblgtd0tVRnlycDJ2MXBHbkpfLWF0VGVzYWRLSU9GdmxoUHhVcEdPM096TlY1SkhtS2Vod1RwWUI2WkdPdHlGbm5UNktLUDY2SU1yVjlBMzFMQ0tPbV9mdlFn?oc=5",
-     "at": "2026-12-04T11:57:01.000Z",
-     "source": "Robinhood"
-    },
-    {
-     "title": "Who protects Nepal's migrant workers from the protectors?",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xLTRkZVBKS29CMGxiZXotejlGVi0tM1JWSWpwTVMwa3cyRU1BWkp2ME1rUTUwendWaDZMQzJWVlVmeXl3cjF1aG1sQkxCeG5HZ1BRMmdJVQ?oc=5",
-     "at": "2026-12-04T09:32:14.000Z",
-     "source": "The Annapurna Express"
-    },
-    {
-     "title": "IAEA helps Nepal assess flooding impacts with nuclear science -- ANS / Nuclear Newswire - American Nuclear Society -- ANS",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdGhUX2JNOWRyUVkyeFV0M1JHbmdnUnRzTWtOVWlvOUJqMGZmS1ZsMHJscUZwZUcwRHByUWRmcW1rdS1zNmdkbU1ycXdwMEpKRUJ6bjlrclhuajBxTFZkdnFDUWVTbzlETk1sdjdxQldYdXh3ZTRXendIRURmdmhKaUFVa3doWFhvQUc2VHR6M3NtR0doeGxoUTFHWkNjdFAyWFRITF9JeGh3ZVhJLWVVaQ?oc=5",
-     "at": "2026-12-04T08:27:18.000Z",
-     "source": "Nepal news"
-    },
-    {
-     "title": "Opinion | Why Nepal’s economy won’t budge",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSk5la1lJYzJQakJiT0JXdkdpakFmS1JoRy1uUmpITGZ4b3JEYjRqckgwbmZNQ2ljUTdiZVEtcHJzNXJSU0pkWU9HTDVmeDRpTXVQVm5TVkdzUkF5WEdMZk90TlRYZ2tRbVNtWWhKbGo5ZXlTeHlGQzV4VVRmMElGTWpB?oc=5",
-     "at": "2026-12-04T01:29:14.000Z",
-     "source": "The Kathmandu Post"
     }
    ]
   },
@@ -458,88 +454,88 @@
    "label": "Discovery & innovation",
    "items": [
     {
-     "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
-     "at": "2026-12-04T23:09:11.000Z",
+     "title": "Crown Holdings makes its sustainability breakthrough with its first-ever CDP A List entry",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ1RTUzN2RlpudThNak51ZkFKY21ERTJoM3V4b1k4RXpOckxPdERaalRUbDFoTU5QdER4a0R6UWtqNmN4UXI0YjUzLXQ0Sm5yVzR2cm1wQmZSc2lfcW9LWkdRNVVKZ0NUVFlEclZ4RUU2Tm5kcTVOVEFnZUdfaHcyUWZEM2NnSUNPNzNwZy13RS13ZXp1QkRnSk56OEY0cFRORXg0RnNNZk9EQ01qNk5QR3JtWFFlcWU1YnRGX2ZaRzdBYndw?oc=5",
+     "at": "2026-12-05T23:37:30.000Z",
+     "source": "AL Circle"
+    },
+    {
+     "title": "Wild fan blockade delays breakthrough Utd win; 88th-min calamity extends City slump - PL Wrap",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPU2xrZmhGWWUycDdFS2llNVlEOXg2QjU3a0dPWE9tVUFJSDFVZEtZSVl2ZTh6TTFEMHkxU29STkNjcUZ6SWc4WVhzanVrZzR3YlJKUEE3UGwxd0JhT2tPVWlrQWZWTWpqaXlMSVQtcjRFd0h6R1BFM1E1MUcxaTVBUnlVTFhpY0NITnpjNnRyQjdkYVIta1J4NmFQOERPSXhwQ0hfWjEwTGd1QWotSV9FbUk5ZzFBREJzRHkySWZqOXRUb1ZxT0otaHRsc0hueDlzc2VCLUxBbllmb1hLS29KYjBWZVFiTnR0UkQ3bDl3WjhDWEJOZWl4Tk9ZNFFNMTl1MDZMZXRGSQ?oc=5",
+     "at": "2026-12-05T22:09:32.000Z",
+     "source": "Fox Sports"
+    },
+    {
+     "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BZHBmNVp4VmtCS01ZUTlTNlF2WEJIOTYzYnNYUHY5SW9BNGFramE1NkV6c1VGdzFGNnEtZXR5aHJQU2NKaTdkRVlNcm5jRVBscFBFdVE4OHJET0Q0Rmc3aDJXbjRfZHRrN3ZJTDd5SQ?oc=5",
+     "at": "2026-12-05T21:30:41.000Z",
+     "source": "Science Daily"
+    },
+    {
+     "title": "Crypto Market Crash Continues as OpenAI Denies Quantum Breakthrough Rumors",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOTh4Y09CbzhiVmw1R2Z2SlZkYWR3TmdKUWhLYWt4UTVGSHo0cE83bWZ6MlB6anpxaVp0b2Q0UUhtN1RZZm9Ld2tZaF9hMGlqa3RBM0FYd2F6LVJBdWg1NUtvSFh4TWdZZ3kzRmFFVWY4SDJCQjRYdVIyN041ZWVUczN1aHlvRFBxTG9uMWpVM0RvbmtENXd3SWlyWF9iUXkydUVnctIBqgFBVV95cUxPTTAzNTN6ZGhrYk96Z2VtR0REbDdJZ19nZndaSXFMcEFRZFJjNXVXQXlIN1FnOUVCbXQ1azFlZVg4dFFTX2NDS0RGakVMdG9iZGJsZzF1blhEdFgwSmhCSHFpZDlZVTFFOW1hS0cteG5WT0RPUzZXNlBRSVlBX2loR3VuWWtqRDNPUEhmMDBXNU5KRGFYLTRjMFdHQVkyNmlDNVJjOFF0akRjQQ?oc=5",
+     "at": "2026-12-05T18:08:11.000Z",
+     "source": "Coinpedia"
+    },
+    {
+     "title": "Stanford doctor’s astounding breakthrough after turning to AI amid ironic cancer diagnosis",
+     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNNEtJOERfUGNzQnZmWlpkWkFiblFPS3RwbkdmeHYyMnRmMjhQUFNsWUI4Q1EzUWdFMVZnTjNvbGstcWN0YXIzSktZSVR2alpBNjRPM1lqdEo0bDNNSnM0c2ctQUx0UkZMYkVLQk9DOG1WLUl6NWhLZHd0dGZfTUg4M3FzLXFXa2JNcExtMTZZclFMR1hTWGZtZnE3Y2F6U3hiekhLS180aUJ5bU1ud3c5SHZwNlQwUjVyOWVpUDcyTW5jXzJmelJBa21fYi11ODl4LVNucHdUUlZ1YnNNdl8tUXlfUVVGRFU3MnFrWTk3Zjl5MWhTVkx3cWVBRVBhV1Z1WC1XSGx1UWZVcVZZZ1hMMVB4X2JNRGVSaEd1V2RyT0UzZ9IBpwJBVV95cUxNQXJtZnpSRnN6ZHBGM1VRY0cybi1nbTc2dTI0SWs1dU9JVFMzdkdSbDZqSC1oQl9fdkhqQVNrVzNuWjcxQlM5RHJjTWZ1Z3BCSWNfX2MyX0YwVGZUVElkOVE4THlLbndwbE45T2NwcjZ5YW9XRWlrUVZGV3FHQl9HdnJRY3R3ZDh4ZUtwaVRKd0cxa2NsNE1Ldjhzc3BZY2duSk4zc00yTFR4eHRiZTJlNEQzMDc0YXFxcDU5RDloLTA3b1A1T1huSUd3MGVXVU5wbmVxdEw4dUJMSlR4QlI4NDdSeEZBcUZ3MktqY0lqaFAtTGpFZEpTRTdrYkUwLUJUbG45SVkwdFdEYURDOS1MU2MtQmtHYnJtS2VoR3JvMDQ1SmVJYWQ4?oc=5",
+     "at": "2026-12-05T18:01:18.000Z",
+     "source": "News24"
+    },
+    {
+     "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+     "at": "2026-12-05T17:50:11.000Z",
      "source": "ScienceDaily"
     },
     {
-     "title": "One of the world’s largest insects is making an incredible comeback",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
-     "at": "2026-12-04T22:35:33.000Z",
+     "title": "Why was Smiles of a Summer Night a major international breakthrough for Ingmar Bergman?",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcXZIb2NJSFppUkw3a2diZ0IzanVfN2lrblRmZ1VzMVBJVUR4VDdzeFoxODlfbS1WN3NoOTVmMVpBN2t0Q25xOFlzbTlGY0VfM0xxbEtxTHNVS0l6MmtJa1hYajF0ZzBnNmRBX0FZMFNtLVJQWUExQTRGNEJMdXJQZ1kyZ25TQzVtdjRyVm44TkdOeXZYMTNZaHg4MllVRUNkVUZsNWgxT0UwTnFsb2ZzRXExcjZDWEEzTWdrczJvM1k?oc=5",
+     "at": "2026-12-05T17:28:49.000Z",
+     "source": "Britannica"
+    },
+    {
+     "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
+     "at": "2026-12-05T16:49:51.000Z",
      "source": "ScienceDaily"
     },
     {
-     "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
-     "at": "2026-12-04T18:28:02.000Z",
+     "title": "Hadjar reveals key personal breakthrough after beating Verstappen for pole",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTW1CWEItVEE3d2EwbWtmWFJFanFEZmhGd0JnSnpXQzJRcnpfWnJIUUxtRzRDazZyTmFOcjNjTzBPajhTbXlyQk4ySVFIMjN3S0QxenJoQU9wLWNiOHhoalhDRjRDVk5mbzNSSFgzMS1SeVhmbkpCTDN2dHBfSDdoMDRuWGNYcktBMTlCTlhkSXFDSU45X0ZlUjNSY3Y1RjA?oc=5",
+     "at": "2026-12-05T16:07:09.000Z",
+     "source": "GPblog"
+    },
+    {
+     "title": "Isack Hadjar admits doubt over Red Bull breakthrough after maiden pole",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRmJTUGpoNHZjdDktcVk1ajlVc01wUXR6SGNYLTM1cHJEc2RtX3hveERfMGxOdjJYVmdNWDBpR3lXVjZhbDNMaVhoa0JIMHZMclVWOHF5a3g2VGJPZzM5VWVNTjFzRkFSWG90Rk1VRjRCR2l4VXcxZm5jOU4xb1lHb3g4UEhxTnRHZHJCcEpmaVJqSGdCNkFjNXoxb2c?oc=5",
+     "at": "2026-12-05T15:35:00.000Z",
+     "source": "RacingNews365"
+    },
+    {
+     "title": "An $18.9m breakthrough for the NPL club that has been waiting since 2015",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb0VJaFI4UjUtTGV6Z0lYTDU5NlptVEdFYklDOTRoaFhoSFptbzNueGluUFNsMFktWU5fSVpGWEVUQmNBZ0R3WTdnd0dkUHpsZlZlVms1LWhwZ1Q1MHhsNFgwUDBmNFUtanZ2SFRSQUR6NVdUbFFiQUVfakVGMmRfSFotTmxONUlRN09sY0FnWXA4MTF1c012TE1DdVg4UEMxbEE?oc=5",
+     "at": "2026-12-05T05:41:10.000Z",
+     "source": "www.highpressau.com"
+    },
+    {
+     "title": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+     "at": "2026-12-05T05:21:30.000Z",
      "source": "ScienceDaily"
     },
     {
-     "title": "Scientists discover fish from the 1800s still swimming in an American river",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
-     "at": "2026-12-04T17:53:21.000Z",
+     "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+     "url": "https://www.nature.com/articles/d41586-026-03994-0",
+     "at": "2026-12-05T00:00:00.000Z",
+     "source": "Nature news"
+    },
+    {
+     "title": "An extinct human species survived where scientists thought it couldn’t",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+     "at": "2026-12-04T23:23:46.000Z",
      "source": "ScienceDaily"
-    },
-    {
-     "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
-     "at": "2026-12-04T16:48:15.000Z",
-     "source": "ScienceDaily"
-    },
-    {
-     "title": "Nature recovery needs urban biodiversity management",
-     "url": "https://www.newscientist.com/article/2602733-nature-recovery-needs-urban-biodiversity-management/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-     "at": "2026-12-04T16:24:31.000Z",
-     "source": "New Scientist"
-    },
-    {
-     "title": "Your gut microbiome may be unique enough to single you out in a crowd",
-     "url": "https://www.newscientist.com/article/2602609-your-gut-microbiome-may-be-unique-enough-to-single-you-out-in-a-crowd/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-     "at": "2026-12-04T15:00:00.000Z",
-     "source": "New Scientist"
-    },
-    {
-     "title": "New Scientist recommends a modern take on Hamlet, with added Radiohead",
-     "url": "https://www.newscientist.com/article/2602642-new-scientist-recommends-a-modern-take-on-hamlet-with-added-radiohead/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-     "at": "2026-12-04T14:00:00.000Z",
-     "source": "New Scientist"
-    },
-    {
-     "title": "OpenAI solved a huge problem in computer science and didn’t even notice",
-     "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-     "at": "2026-12-04T14:00:00.000Z",
-     "source": "New Scientist"
-    },
-    {
-     "title": "Long-term stewardship: the overlooked key to nature recovery",
-     "url": "https://www.newscientist.com/article/2602590-long-term-stewardship-the-overlooked-key-to-nature-recovery/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-     "at": "2026-12-04T12:52:11.000Z",
-     "source": "New Scientist"
-    },
-    {
-     "title": "Why saving nature takes more than conservation",
-     "url": "https://www.newscientist.com/article/2602597-why-saving-nature-takes-more-than-conservation/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-     "at": "2026-12-04T12:51:01.000Z",
-     "source": "New Scientist"
-    },
-    {
-     "title": "Hydrogen planes could avoid contrails as well as CO2 emissions",
-     "url": "https://www.newscientist.com/article/2602242-hydrogen-planes-could-avoid-contrails-as-well-as-co2-emissions/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-     "at": "2026-12-04T12:00:00.000Z",
-     "source": "New Scientist"
-    },
-    {
-     "title": "Brain benefits of exercise could be transferred in a blood sample",
-     "url": "https://www.newscientist.com/article/2602321-brain-benefits-of-exercise-could-be-transferred-in-a-blood-sample/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-     "at": "2026-12-04T10:00:00.000Z",
-     "source": "New Scientist"
-    },
-    {
-     "title": "Three of the best board games for science lovers",
-     "url": "https://www.newscientist.com/article/2602180-three-of-the-best-board-games-for-science-lovers/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-     "at": "2026-12-04T10:00:00.000Z",
-     "source": "New Scientist"
     }
    ]
   }
